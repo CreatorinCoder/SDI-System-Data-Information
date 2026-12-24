@@ -1,0 +1,5 @@
+Languages:
+python version 3.14.7
+Libraries:
+termcolor - https://pypi.org/project/termcolor/
+psutil - https://pypi.org/project/psutil/

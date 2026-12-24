@@ -1,0 +1,5 @@
+SDI - System Data Information
+RU:
+Данное ПО предназначено для комфортной работы с ПК, с помощью SDI вы можете быстро узнать какую либо информацию, например о занятости диска, какая у вас ОС. ВНИМАНИЕ: Данное ПО находится в ранней версии, так-что функционал очень ограничен, но в будущем будут добавляться всё новые и новые возможности.
+US:
+This software is designed for comfortable PC use. With IDI, you can quickly find out any information you need, for example, about disk usage or the operating system you have. WARNING: This software is in an early version, so its functionality is very limited, but new features will be added in the future.
