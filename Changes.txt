@@ -1,2 +1,5 @@
-Version: 0.0.1 (Alpha)
-Without changes.
+Version: 0.0.2 (Alpha) (25.12.2026)
+RU:
+Добавлена команда version благодаря которой можно получить версию SDI
+US:
+The version command has been added, which allows you to obtain the SDI version.
