@@ -1,5 +1,31 @@
+Version: 0.0.1 (Alpha) (24.12.2026)
+RU:
+Без изменений.
+US:
+Without changes.
+
 Version: 0.0.2 (Alpha) (25.12.2026)
 RU:
 Добавлена команда version благодаря которой можно получить версию SDI
 US:
 The version command has been added, which allows you to obtain the SDI version.
+
+Version: 0.0.3 (Alpha) (25.12.2026)
+RU:
+Добавлены новые команды:
+SYS_FreeC - Показать свободное место диска C (ГБ)
+SYS_FreeD - Показать свободное место диска D (ГБ)
+SYS_FreeE - Показать свободное место устройства E (ГБ)
+SYS_TotalC - Показать общее место диска C (ГБ)
+SYS_TotalD - Показать общее место диска D (ГБ)
+SYS_TotalE - Показать общее место устройства E (ГБ)
+Данные о размерах стали точнее
+US:
+New commands have been added:
+SYS_FreeC - Show free space on drive C (GB)
+SYS_FreeD - Show free space on drive D (GB)
+SYS_FreeE - Show free space on device E (GB)
+SYS_TotalC - Show total space on drive C (GB)
+SYS_TotalD - Show total space on drive D (GB)
+SYS_TotalE - Show total space on device E (GB)
+The data on dimensions has become more accurate.
